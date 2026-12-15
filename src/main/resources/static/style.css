@@ -1,0 +1,95 @@
+
+* {
+    box-sizing: border-box;
+}
+
+body {
+    font-family: Arial, sans-serif;
+    background-color: #f1f5f9;
+    margin: 0;
+    padding: 30px;
+    color: #1e293b;
+}
+
+h1 {
+    text-align: center;
+    color: #1e3a8a;
+    margin-bottom: 25px;
+}
+
+h2 {
+    text-align: center;
+    margin-top: 25px;
+}
+
+#totalAmount {
+    color: #15803d;
+    font-weight: bold;
+}
+
+form {
+    background-color: white;
+    max-width: 450px;
+    margin: 25px auto;
+    padding: 25px;
+    border-radius: 12px;
+    box-shadow: 0 3px 10px rgba(0, 0, 0, 0.08);
+}
+
+input,
+textarea {
+    width: 100%;
+    padding: 12px;
+    margin-top: 8px;
+    border: 1px solid #cbd5e1;
+    border-radius: 6px;
+    font-size: 15px;
+}
+
+textarea {
+    resize: vertical;
+    min-height: 80px;
+}
+
+button {
+    padding: 11px 16px;
+    background-color: #2563eb;
+    color: white;
+    border: none;
+    border-radius: 6px;
+    cursor: pointer;
+    font-size: 15px;
+}
+
+button:hover {
+    background-color: #1d4ed8;
+}
+
+form button {
+    width: 100%;
+}
+
+#expenseList {
+    max-width: 600px;
+    margin: 20px auto;
+}
+
+#expenseList div {
+    background-color: white;
+    padding: 18px;
+    margin-bottom: 15px;
+    border-radius: 10px;
+    box-shadow: 0 2px 7px rgba(0, 0, 0, 0.06);
+}
+
+#expenseList h3 {
+    color: #1d4ed8;
+}
+
+#expenseList button {
+    background-color: #dc2626;
+}
+
+#expenseList button:hover {
+    background-color: #b91c1c;
+}
